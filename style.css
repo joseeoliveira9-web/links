@@ -5,26 +5,33 @@
 }
 
 body{
-    display: flex;
-    align-items: center;
-    justify-content: center;
     height: 100vh;
     background-color: chartreuse;
 }
 .container {
-    background-color: antiquewhite;
+    background-color: cornsilk;
     display: flex;
     flex-direction: column;
     align-items: center;
+    max-width: 50em;
+margin: 0 auto;
     justify-content: center;
     gap: 1em;
     padding: 5em;
     border-radius: 2em;
-    border: 1px solid color(srgb green );
+    border: 1px solid #000;
 }
 
 .container img{  
 
-    max-width: 30em;
+    max-width: 15em;
     border-radius: 50em;
+}
+
+footer
+{
+text-align: center;
+position: absolute;
+bottom: 0;
+width: 100%;
 }
